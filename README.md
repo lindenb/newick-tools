@@ -125,6 +125,8 @@ However, mistakes may happen. All bug reports are highly appreciated.
 
 ## The team
 
+The code was most probably inspired by https://github.com/lindenb/newicktools/ and https://www.biostars.org/p/83961/
+
 * Paschalia Kapli
 * Sarah Lutteropp
 * Tom&aacute;&scaron; Flouri
